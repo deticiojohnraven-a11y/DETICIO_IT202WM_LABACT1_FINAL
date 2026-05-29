@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>DETICIO_IT202WM_LABACT1_FINAL</AssemblyName>
+    <RootNamespace>DETICIO_IT202WM_LABACT1_FINAL</RootNamespace>
+    <ApplicationIcon></ApplicationIcon>
+    <StartupObject>DETICIO_IT202WM_LABACT1_FINAL.Program</StartupObject>
+  </PropertyGroup>
+
+</Project>
